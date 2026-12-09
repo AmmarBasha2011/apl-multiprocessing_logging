@@ -1,20 +1,20 @@
 {
-  "name": "multiprocessing_logging",
-  "package": "multiprocessing-logging",
-  "version": "1.0.0",
-  "title": "مكتبة multiprocessing_logging — مكتبة multiprocessing_logging للغة APL للغة APL",
-  "description": "مكتبة multiprocessing_logging للغة APL. كلمات عربية للغة APL تلف حزمة multiprocessing_logging.",
-  "entry": "multiprocessing_logging_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "multiprocessing-logging"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "multiprocessing_logging"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-multiprocessing_logging"
+ "name": "multiprocessing_logging",
+ "package": "multiprocessing-logging",
+ "version": "1.0.0",
+ "title": "مكتبة multiprocessing_logging للغة APL",
+ "description": "مكتبة multiprocessing_logging للغة APL. كلمات عربية للغة APL تلف حزمة multiprocessing_logging.",
+ "entry": "multiprocessing_logging_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "multiprocessing-logging"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "multiprocessing_logging"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-multiprocessing_logging"
 }
